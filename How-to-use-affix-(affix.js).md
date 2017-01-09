@@ -29,6 +29,8 @@ CT.Affix.options = {
 		]
 		*/
 	push: undefined, // selector off top affix have not hide, this affix will push selector when it begin hide.
+	watch: false, // if this affix have size change anytime, set 'true' to affix working properly.
+			//**** it can make your site slow.****//
 	mobile: false, // Enable support affix on mobile.
 	tablet: true, // Enable support affix on tablet.
 	initCss: '', // Custom css will apply to element when first initialize.
@@ -49,6 +51,7 @@ CT.Affix.options = {
 ### Custom a effect.
 ```javascript
 CT.Affix.hideEffects['effectname'] = function(i){
+	// this: affix instace.
 	// i = 0: begin hide.
 	// i = 0.5: affix is hide 50%.
 	// i = 1: end hide out.
