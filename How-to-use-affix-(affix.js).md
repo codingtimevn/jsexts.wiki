@@ -1,4 +1,4 @@
 ### Fist use
-1. [Insert core]()
+1. [Insert core](../wiki/)
 
 `asdfgasdfasd`
