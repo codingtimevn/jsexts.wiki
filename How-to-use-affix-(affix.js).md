@@ -1,6 +1,6 @@
 ###This Affix will run with a schedule. you can initialize multi affix, multi columns.
 ## Some example.
-1. Basic example.
+1. [Basic example](https://jsfiddle.net/coddingtime/nkey7d5c/13/).
 2. Multi affix example.
 3. Columns Example.
 4. Effects example.
