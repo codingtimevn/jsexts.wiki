@@ -60,4 +60,12 @@ CT.Affix.hideEffects['effectname'] = function(i){
 		opacity: 1 - i
 	});
 }
-``
+```
+### Some static method and static property.
+```javascript
+CT.Affix.affixs // Instances of affix had initialize.
+CT.Affix.hideEffects // All effect function of hide.
+CT.Affix.reset() // method reset all affix.
+CT.Affix.repairColumns() // method repair all columns.
+CT.Affix.setAffix()
+```
