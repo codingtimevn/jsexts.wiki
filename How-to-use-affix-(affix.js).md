@@ -45,4 +45,15 @@ CT.Affix.options = {
 			*/
 }
 ```
-`asdfgasdfasd`
+### Custom a effect.
+```javascript
+CT.Affix.hideEffects['effectname'] = function(i){
+	// i = 0: begin hide.
+	// i = 0.5: affix is hide 50%.
+	// i = 1: end hide out.
+	this.element.css({
+		transform: 'translateY(-'+(i*(this.rect.height + this.options.space))+'px)',
+		opacity: 1 - i
+	});
+}
+``
