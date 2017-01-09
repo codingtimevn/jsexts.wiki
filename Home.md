@@ -16,3 +16,4 @@ If your have clone this project, please rewrite root url your "src/" url:
 ```javascript
 CT.require._rootURL = "[your url]/src/" //ex: //cdn.rawgit.com/codingtimevn/jsexts/4f1282f2/src/
 ```
+Please read this [document](aasdf) to see how to using core Coddingtime.
