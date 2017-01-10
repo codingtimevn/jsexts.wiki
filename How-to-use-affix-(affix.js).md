@@ -5,7 +5,7 @@
 4. [Custom a effect.](#custom-a-effect).
 5. [Static](#some-static-method-and-static-property).
 6. [Events](#events).
-7. [Import to shopify](#inport-to-shopify).
+7. [Import to shopify](#import-to-shopify).
 
 
 
