@@ -2,7 +2,10 @@
 1. [Some example](#some-example).
 2. [Fist use](#fist-use).
 3. [Default options](#default-options).
-4. [#custom-a-effect](#custom-a-effect).
+4. [Custom a effect.](#custom-a-effect).
+5. [Static](#some-static-method-and-static-property).
+6. [Events](#events).
+7. [Import to shopify](#inport-to-shopify).
 
 
 
@@ -77,3 +80,5 @@ CT.Affix.reset() // method reset all affix.
 CT.Affix.repairColumns() // method repair all columns.
 CT.Affix.setAffix()
 ```
+### Events.
+### Import to shopify.
