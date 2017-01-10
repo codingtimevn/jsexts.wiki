@@ -3,7 +3,7 @@
 2. [First use](#first-use).
 3. [Default options](#default-options).
 4. [Custom an effect.](#custom-an-effect).
-5. [Static](#some-static-method-and-static-property).
+5. [Some static and public](#some-static-and-public).
 6. [Events](#events).
 7. [Import to shopify](#import-to-shopify).
 
@@ -73,13 +73,44 @@ CT.Affix.hideEffects['effectname'] = function(i){
 ```
 ### Some static method and static property.
 ```javascript
+//static
 CT.Affix.affixs // Instances of affix had initialize.
 CT.Affix.hideEffects // All effect function of hide.
 CT.Affix.reset() // method reset all affix.
 CT.Affix.repairColumns() // method repair all columns.
 CT.Affix.setAffix()
+
+
+//public of instance.
+var instance = new CT.Affix([selector]);
+
+instance.options // options of affix.
+instance.rect // offset and size element.
+instance.active // affix is runing.
+instance.space // calculated space top affix.
+instance.hides // all element will push affix.
+instance.beforeAffixs // all top elements comparison this column of affix.
+instance.afterAffixs // all bottom elements comparison this column of affix.
+instance.element // element of affix.
+instance.style // default style of element.
+instance.holder // holder of affix.
+
+instance.enable(enable) // set enable/disable (true/false) affix. return boolean.
+instance.remove() // remove affix.
+instance.setOption(options) // set option and refresh affix. options: object options. ex: {space: 10}
+instance.reset() // clear all calculated and calculate affix.
 ```
-### Events.
+### Events and data.
+Get instance of affix from element.
+```javascript
+var instance = jQuery([selector]).data('ctAffixInstance');
+instance.setOption({space:10});
+```
+
+
+
+
+
 ### Import to shopify.
 This code is example import to debut theme shopify.
 Create a new section with name: "coddingtime-affix.liquid".
