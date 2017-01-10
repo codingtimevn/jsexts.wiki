@@ -82,7 +82,10 @@ CT.Affix.setAffix()
 ```
 ### Events.
 ### Import to shopify.
+This code is example import to debut theme shopify.
+Create a new section with name: "coddingtime-affix.liquid".
 
+`coddingtime-affix.liquid`
 ```html
 {% if section.blocks.size > 0 %}
   <script type="text/javascript" src="https://localhost/jsexts/src/core.js"></script>
@@ -243,5 +246,8 @@ CT.Affix.setAffix()
 	]
   }
 {% endschema %}
-
 ```
+Include this section to your layout `theme.liquid` with code `{% section 'coddingtime-affix' %}`.
+
+Custom theme to configs affix. See [Default options](#default-options) or [Some example](#some-example).
+
