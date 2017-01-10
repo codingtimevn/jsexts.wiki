@@ -1,8 +1,8 @@
 ###This Affix will run with a schedule. you can initialize multi affix, multi columns.
 ## Some example.
 1. [Basic example](https://jsfiddle.net/coddingtime/nenk8obt/).
-2. Columns Example.
-3. Effects example.
+2. [Columns Example](https://jsfiddle.net/coddingtime/jpe03pp2/4/).
+3. [Effects example](https://jsfiddle.net/coddingtime/6L3yaqt5/1/).
 4. Master config.
 
 ### Fist use
