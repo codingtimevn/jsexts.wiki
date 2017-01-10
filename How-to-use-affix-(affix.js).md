@@ -88,9 +88,9 @@ Create a new section with name: "coddingtime-affix.liquid".
 `coddingtime-affix.liquid`
 ```html
 {% if section.blocks.size > 0 %}
-  <script type="text/javascript" src="//cdn.rawgit.com/codingtimevn/jsexts/1e80eefc/src/core.js"></script>
+  <script type="text/javascript" src="//cdn.rawgit.com/codingtimevn/jsexts/master/src/core.js"></script>
   <script type="text/javascript">
-    CT.require._rootUrl = "https://localhost/jsexts/src/";
+    CT.require._rootUrl = "//cdn.rawgit.com/codingtimevn/jsexts/master/src/";
     CT.require('CT.Affix', 'affix.js', function(Affix){
         var getHides = function(s){
               s=s.split('\n');
