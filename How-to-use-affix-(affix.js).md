@@ -1,8 +1,8 @@
 ## Contents
 1. [Some example](#some-example).
-2. [Fist use](#fist-use).
+2. [First use](#first-use).
 3. [Default options](#default-options).
-4. [Custom a effect.](#custom-a-effect).
+4. [Custom an effect.](#custom-an-effect).
 5. [Static](#some-static-method-and-static-property).
 6. [Events](#events).
 7. [Import to shopify](#import-to-shopify).
@@ -16,7 +16,7 @@
 2. [Columns and effect Example](https://jsfiddle.net/coddingtime/6L3yaqt5/2/).
 3. Master config.
 
-### Fist use
+### First use
 1. [Insert core](../wiki/)
 2. Load `affix.js`:
 ```javascript
@@ -58,7 +58,7 @@ CT.Affix.options = {
 			*/
 }
 ```
-### Custom a effect.
+### Custom an effect.
 ```javascript
 CT.Affix.hideEffects['effectname'] = function(i){
 	// this: affix instace.
