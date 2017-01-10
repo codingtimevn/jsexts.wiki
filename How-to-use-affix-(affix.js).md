@@ -4,7 +4,7 @@
 3. [Default options](#default-options).
 4. [Custom an effect.](#custom-an-effect).
 5. [Some static and public](#some-static-and-public).
-6. [Events](#events).
+6. [Events and data](#events-and-data).
 7. [Import to shopify](#import-to-shopify).
 
 
@@ -71,7 +71,7 @@ CT.Affix.hideEffects['effectname'] = function(i){
 	});
 }
 ```
-### Some static method and static property.
+### Some static and public.
 ```javascript
 //static
 CT.Affix.affixs // Instances of affix had initialize.
@@ -101,10 +101,43 @@ instance.setOption(options) // set option and refresh affix. options: object opt
 instance.reset() // clear all calculated and calculate affix.
 ```
 ### Events and data.
-Get instance of affix from element.
 ```javascript
+//Get instance of affix from element.
 var instance = jQuery([selector]).data('ctAffixInstance');
 instance.setOption({space:10});
+
+//bind event to an instance.
+jQuery([selector]).bind('ct-affix-start',function(e,affix){ //affix is instance.
+	console.log(affix)
+});
+/***** Events *****
+ct-affix-start: trigger on element start fixed.
+ct-affix-stop: triggler on element end fixed.
+ct-affix-in: trigger on element from invisible to visible. on show
+ct-affix-out: trigger on element from visible to invisible. on hide
+ct-affix-remove: trigger on remove affix. return false if you want cancel remove.
+*/
+jQuery([selector]).bind('ct-affix-effect',function(e,affix,i){
+	//trigger by step set effect.
+	//i: percent of hide/show status. from 0 -> 1
+	console.log(i)
+});
+
+//bind globall event
+jQuery(CT.Affix).bind('add',function(e,selector,options){
+	//trigger on add new affix.
+	console.log(selector,options);
+	// return false if you don't want add this affix.
+});
+jQuery(CT.Affix).bind('added',function(e,affix){
+	//trigger on added new affix. affix: instance of affix.
+	console.log(affix);
+});
+jQuery(CT.Affix).bind('remove',function(e,affix){
+	//trigger on remove an affix.
+	console.log(affix);
+	//return false if you want cancel remove.
+});
 ```
 
 
